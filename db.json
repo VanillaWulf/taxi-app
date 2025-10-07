@@ -1,0 +1,58 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Иван Петров",
+      "pickupLocation": "ул. Ленина, 15",
+      "dropoffLocation": "пр. Мира, 42",
+      "driverName": "Алексей Смирнов",
+      "status": "В пути",
+      "price": 450
+    },
+    {
+      "id": 2,
+      "customerName": "Мария Иванова",
+      "pickupLocation": "ул. Гагарина, 8",
+      "dropoffLocation": "ул. Пушкина, 23",
+      "driverName": "Дмитрий Козлов",
+      "status": "Доставлен",
+      "price": 320
+    },
+    {
+      "id": 3,
+      "customerName": "Сергей Николаев",
+      "pickupLocation": "пр. Победы, 101",
+      "dropoffLocation": "ул. Советская, 67",
+      "driverName": "Михаил Волков",
+      "status": "Ожидает",
+      "price": 580
+    },
+    {
+      "id": 4,
+      "customerName": "Елена Соколова",
+      "pickupLocation": "ул. Кирова, 34",
+      "dropoffLocation": "пр. Ленина, 89",
+      "driverName": "Андрей Морозов",
+      "status": "В пути",
+      "price": 410
+    },
+    {
+      "id": 5,
+      "customerName": "Дмитрий Федоров",
+      "pickupLocation": "ул. Чехова, 12",
+      "dropoffLocation": "ул. Горького, 45",
+      "driverName": "Владимир Новиков",
+      "status": "Доставлен",
+      "price": 390
+    },
+    {
+      "id": 6,
+      "customerName": "Ольга Васильева",
+      "pickupLocation": "пр. Строителей, 56",
+      "dropoffLocation": "ул. Маяковского, 78",
+      "driverName": "Игорь Павлов",
+      "status": "Ожидает",
+      "price": 520
+    }
+  ]
+}
